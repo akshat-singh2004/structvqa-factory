@@ -1,0 +1,21 @@
+{
+  "task_id": "f4_challan_clause42_cement_penalty_inr_123",
+  "family": "challan_audit",
+  "subtype": "clause42_cement_penalty_inr",
+  "seed": 123,
+  "difficulty": "hard",
+  "image_path": "outputs\\task_024_challan_audit_clause42_cement_penalty_inr_s123\\image.png",
+  "question": "Compare the claimed cement bags in Panel A against the actual PLC Cement Silo weight in Panel B. Using the Clause 42 formula at the bottom, compute the exact double-recovery penalty in INR (integer only).",
+  "answer_type": "integer",
+  "ground_truth": "3360",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "60 bags",
+    "2800 kg"
+  ],
+  "reasoning_steps": [
+    "PLC dispensed cement bags = 2800 kg / 50 kg = 56 bags",
+    "Missing bags = 60 - 56 = 4 bags",
+    "Clause 42 double recovery = 2 * 4 * INR 420 = INR 3360"
+  ]
+}

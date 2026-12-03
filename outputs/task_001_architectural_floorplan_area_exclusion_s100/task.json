@@ -1,0 +1,23 @@
+{
+  "task_id": "f1_floorplan_area_exclusion_100",
+  "family": "architectural_floorplan",
+  "subtype": "area_exclusion",
+  "seed": 100,
+  "difficulty": "easy",
+  "image_path": "outputs\\task_001_architectural_floorplan_area_exclusion_s100\\image.png",
+  "question": "Using the room dimensions shown in the floorplan, what is the total combined floor area (in square meters, rounded to 2 decimal places) of all habitable rooms excluding any Service Shaft?",
+  "answer_type": "number",
+  "ground_truth": "48.16",
+  "tolerance": 0.05,
+  "required_visual_primitives": [
+    "Office Cabin",
+    "Conference Room",
+    "Dining Hall",
+    "Service Shaft"
+  ],
+  "reasoning_steps": [
+    "Identify non-shaft rooms: Office Cabin, Conference Room, Dining Hall",
+    "Exclude service shaft: Service Shaft",
+    "Sum room areas (w*h): 48.16 sq m"
+  ]
+}

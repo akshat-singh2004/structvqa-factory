@@ -1,0 +1,21 @@
+{
+  "task_id": "f2_rebar_total_steel_area_mm2_113",
+  "family": "rebar_section",
+  "subtype": "total_steel_area_mm2",
+  "seed": 113,
+  "difficulty": "easy",
+  "image_path": "outputs\\task_014_rebar_section_total_steel_area_mm2_s113\\image.png",
+  "question": "Count the bottom tension bars (red circles) inside the beam stirrup, read their diameter from the callout, and compute their total cross-sectional steel area in sq mm (rounded to 2 decimal places) using the formula printed in the title block.",
+  "answer_type": "number",
+  "ground_truth": "804.25",
+  "tolerance": 0.5,
+  "required_visual_primitives": [
+    "Ø16 mm",
+    "3.1416"
+  ],
+  "reasoning_steps": [
+    "Visually count red bottom tension bars inside stirrup: 4",
+    "Read bottom bar diameter from callout: 16 mm",
+    "Compute 4 * (3.1416 / 4) * 16^2 = 804.25 sq mm"
+  ]
+}

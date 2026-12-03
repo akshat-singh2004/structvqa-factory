@@ -1,0 +1,21 @@
+{
+  "task_id": "f4_challan_ghost_volume_m3_103",
+  "family": "challan_audit",
+  "subtype": "ghost_volume_m3",
+  "seed": 103,
+  "difficulty": "easy",
+  "image_path": "outputs\\task_004_challan_audit_ghost_volume_m3_s103\\image.png",
+  "question": "Cross-check Panel A (Supplier Challan) against Panel B (Weighbridge Log) using the concrete density constant at the bottom. What is the overbilled ghost concrete volume in cubic meters (rounded to 2 decimal places)?",
+  "answer_type": "number",
+  "ground_truth": "3.00",
+  "tolerance": 0.05,
+  "required_visual_primitives": [
+    "12.00 m^3",
+    "2400"
+  ],
+  "reasoning_steps": [
+    "Compute weighbridge net mass: 33450 - 11850 = 21600 kg",
+    "Convert to m^3 at 2400 kg/m^3: 21600 / 2400 = 9.00 m^3",
+    "Subtract from billed challan volume: 12.00 - 9.00 = 3.00 m^3"
+  ]
+}

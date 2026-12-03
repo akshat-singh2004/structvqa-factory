@@ -1,0 +1,21 @@
+{
+  "task_id": "f3_scurve_variance_at_month_106",
+  "family": "scurve_chart",
+  "subtype": "variance_at_month",
+  "seed": 106,
+  "difficulty": "medium",
+  "image_path": "outputs\\task_007_scurve_chart_variance_at_month_s106\\image.png",
+  "question": "At period M2, what is the exact percentage-point slippage (Planned % minus Actual %) between the two curves? Note that all data points fall on 5% grid lines.",
+  "answer_type": "integer",
+  "ground_truth": "10",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "M2",
+    "Planned Progress",
+    "Actual Progress"
+  ],
+  "reasoning_steps": [
+    "Read Planned (25%) and Actual (15%) at M2",
+    "Compute variance: 25 - 15 = 10"
+  ]
+}

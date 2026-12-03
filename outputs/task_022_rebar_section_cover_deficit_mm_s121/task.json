@@ -1,0 +1,21 @@
+{
+  "task_id": "f2_rebar_cover_deficit_mm_121",
+  "family": "rebar_section",
+  "subtype": "cover_deficit_mm",
+  "seed": 121,
+  "difficulty": "hard",
+  "image_path": "outputs\\task_022_rebar_section_cover_deficit_mm_s121\\image.png",
+  "question": "Compare the Actual Clear Cover in the callout panel against the Minimum Clear Cover rule printed in the title block. What is the clear-cover deficit in mm (required minimum minus actual provided; reply 0 if compliant)?",
+  "answer_type": "integer",
+  "ground_truth": "15",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "35 mm",
+    "MIN CLEAR COVER = 50 mm"
+  ],
+  "reasoning_steps": [
+    "Read title block minimum clear cover: 50 mm",
+    "Read actual clear cover on section: 35 mm",
+    "Compute deficit max(0, 50 - 35) = 15 mm"
+  ]
+}

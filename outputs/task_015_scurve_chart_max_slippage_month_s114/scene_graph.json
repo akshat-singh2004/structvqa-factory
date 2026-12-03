@@ -1,0 +1,191 @@
+{
+  "task_id": "f3_scurve_max_slippage_month_114",
+  "family": "scurve_chart",
+  "seed": 114,
+  "difficulty": "easy",
+  "units": "%",
+  "canvas_width_m": 16.0,
+  "canvas_height_m": 11.0,
+  "rooms": [],
+  "doors": [],
+  "columns": [],
+  "primitives": {
+    "months": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "planned_pct": [
+      10,
+      30,
+      50,
+      65,
+      85,
+      100
+    ],
+    "actual_pct": [
+      5,
+      15,
+      25,
+      60,
+      75,
+      85
+    ],
+    "query_month": "M2"
+  },
+  "title_block_rules": {
+    "milestone_gate_pct": 25,
+    "grid_step_pct": 5,
+    "drawing_code": "SCH-SC-0114"
+  },
+  "rendered_text_boxes": [
+    {
+      "label": "0%",
+      "x0": 1.765,
+      "y0": 2.683,
+      "x1": 1.95,
+      "y1": 2.917,
+      "font_size": 7.8
+    },
+    {
+      "label": "20%",
+      "x0": 1.672,
+      "y0": 3.923,
+      "x1": 1.95,
+      "y1": 4.157,
+      "font_size": 7.8
+    },
+    {
+      "label": "40%",
+      "x0": 1.672,
+      "y0": 5.163,
+      "x1": 1.95,
+      "y1": 5.397,
+      "font_size": 7.8
+    },
+    {
+      "label": "60%",
+      "x0": 1.672,
+      "y0": 6.403,
+      "x1": 1.95,
+      "y1": 6.637,
+      "font_size": 7.8
+    },
+    {
+      "label": "80%",
+      "x0": 1.672,
+      "y0": 7.643,
+      "x1": 1.95,
+      "y1": 7.877,
+      "font_size": 7.8
+    },
+    {
+      "label": "100%",
+      "x0": 1.579,
+      "y0": 8.883,
+      "x1": 1.95,
+      "y1": 9.117,
+      "font_size": 7.8
+    },
+    {
+      "label": "M1",
+      "x0": 2.205,
+      "y0": 2.26,
+      "x1": 2.395,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "M2",
+      "x0": 4.525,
+      "y0": 2.26,
+      "x1": 4.715,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "M3",
+      "x0": 6.845,
+      "y0": 2.26,
+      "x1": 7.035,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "M4",
+      "x0": 9.165,
+      "y0": 2.26,
+      "x1": 9.355,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "M5",
+      "x0": 11.485,
+      "y0": 2.26,
+      "x1": 11.675,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "M6",
+      "x0": 13.805,
+      "y0": 2.26,
+      "x1": 13.995,
+      "y1": 2.5,
+      "font_size": 8.0
+    },
+    {
+      "label": "GATE: 25%",
+      "x0": 14.08,
+      "y0": 4.236,
+      "x1": 14.892,
+      "y1": 4.464,
+      "font_size": 7.6
+    },
+    {
+      "label": "CONSTRUCTION PROGRESS S-CURVE (PLANNED VS. ACTUAL) | SCH-SC-0114",
+      "x0": 4.504,
+      "y0": 10.312,
+      "x1": 11.496,
+      "y1": 10.588,
+      "font_size": 9.2
+    },
+    {
+      "label": "[Blue Dashed ●] Planned Progress (%)",
+      "x0": 3.133,
+      "y0": 9.533,
+      "x1": 6.467,
+      "y1": 9.767,
+      "font_size": 7.8
+    },
+    {
+      "label": "[Red Solid ■] Actual Progress (%)",
+      "x0": 9.672,
+      "y0": 9.533,
+      "x1": 12.728,
+      "y1": 9.767,
+      "font_size": 7.8
+    },
+    {
+      "label": "STRUCTVQA SCHEDULE GOVERNANCE | GRID STEP: 5% MINOR / 20% MAJOR | MILESTONE RELEASE GATE = 25%",
+      "x0": 3.758,
+      "y0": 1.386,
+      "x1": 12.242,
+      "y1": 1.614,
+      "font_size": 7.6
+    },
+    {
+      "label": "ALL DATA POINTS ALIGN EXACTLY TO 5% GRID INCREMENTS  |  SLIPPAGE = PLANNED (%) MINUS ACTUAL (%)",
+      "x0": 3.882,
+      "y0": 0.71,
+      "x1": 12.118,
+      "y1": 0.929,
+      "font_size": 7.3
+    }
+  ],
+  "metadata": {}
+}

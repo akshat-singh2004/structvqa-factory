@@ -1,0 +1,21 @@
+{
+  "task_id": "f4_challan_escrow_hold_inr_107",
+  "family": "challan_audit",
+  "subtype": "escrow_hold_inr",
+  "seed": 107,
+  "difficulty": "medium",
+  "image_path": "outputs\\task_008_challan_audit_escrow_hold_inr_s107\\image.png",
+  "question": "Using the contract rate in Panel A, the weighbridge weights in Panel B, and the Escrow Hold formula at the bottom, calculate the exact Escrow Hold amount in INR (integer only, no currency symbol or commas).",
+  "answer_type": "integer",
+  "ground_truth": "19500",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "INR 7800",
+    "9.00 m^3"
+  ],
+  "reasoning_steps": [
+    "Delivered volume = (28700 - 13100) / 2400 = 6.50 m^3",
+    "Ghost volume = 9.00 - 6.50 = 2.50 m^3",
+    "Escrow hold = 2.50 * INR 7800 = INR 19500"
+  ]
+}

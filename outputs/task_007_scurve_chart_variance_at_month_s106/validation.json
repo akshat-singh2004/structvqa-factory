@@ -1,0 +1,31 @@
+{
+  "task_id": "f3_scurve_variance_at_month_106",
+  "passed": true,
+  "gates": [
+    {
+      "gate": "image_artifact",
+      "passed": true,
+      "detail": "PNG resolution 1680x1152 (OK)"
+    },
+    {
+      "gate": "legibility_no_overlap",
+      "passed": true,
+      "detail": "Zero text collisions; all fonts >= 7.0pt"
+    },
+    {
+      "gate": "visual_grounding",
+      "passed": true,
+      "detail": "All required visual primitives verified in rendered labels"
+    },
+    {
+      "gate": "no_prompt_leakage",
+      "passed": true,
+      "detail": "Question does not leak ground truth"
+    },
+    {
+      "gate": "programmatic_ground_truth",
+      "passed": true,
+      "detail": "Re-solver matched exact ground truth (10)"
+    }
+  ]
+}

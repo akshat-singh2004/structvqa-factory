@@ -1,0 +1,434 @@
+{
+  "task_id": "f1_floorplan_perimeter_column_count_108",
+  "family": "architectural_floorplan",
+  "seed": 108,
+  "difficulty": "hard",
+  "units": "m",
+  "canvas_width_m": 14.4,
+  "canvas_height_m": 12.8,
+  "rooms": [
+    {
+      "id": "R0_0",
+      "name": "Guest Room",
+      "category": "habitable",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 3.6,
+      "h": 3.2
+    },
+    {
+      "id": "R0_1",
+      "name": "Office Cabin",
+      "category": "habitable",
+      "x": 3.6,
+      "y": 0.0,
+      "w": 5.2,
+      "h": 3.2
+    },
+    {
+      "id": "R0_2",
+      "name": "Master Bedroom",
+      "category": "habitable",
+      "x": 8.8,
+      "y": 0.0,
+      "w": 5.6,
+      "h": 3.2
+    },
+    {
+      "id": "R1_0",
+      "name": "Living Room",
+      "category": "habitable",
+      "x": 0.0,
+      "y": 3.2,
+      "w": 3.6,
+      "h": 5.2
+    },
+    {
+      "id": "R1_1",
+      "name": "Study",
+      "category": "habitable",
+      "x": 3.6,
+      "y": 3.2,
+      "w": 5.2,
+      "h": 5.2
+    },
+    {
+      "id": "R1_2",
+      "name": "Studio Bay",
+      "category": "habitable",
+      "x": 8.8,
+      "y": 3.2,
+      "w": 5.6,
+      "h": 5.2
+    },
+    {
+      "id": "R2_0",
+      "name": "Conference Room",
+      "category": "habitable",
+      "x": 0.0,
+      "y": 8.4,
+      "w": 3.6,
+      "h": 4.4
+    },
+    {
+      "id": "R2_1",
+      "name": "Lounge",
+      "category": "habitable",
+      "x": 3.6,
+      "y": 8.4,
+      "w": 5.2,
+      "h": 4.4
+    },
+    {
+      "id": "R2_2",
+      "name": "Service Shaft",
+      "category": "service_shaft",
+      "x": 8.8,
+      "y": 8.4,
+      "w": 5.6,
+      "h": 4.4
+    }
+  ],
+  "doors": [
+    {
+      "id": "D1",
+      "room_a": "R0_0",
+      "room_b": "R1_0",
+      "orientation": "horizontal",
+      "x": 1.8,
+      "y": 3.2,
+      "width": 0.9
+    },
+    {
+      "id": "D2",
+      "room_a": "R0_0",
+      "room_b": "R0_1",
+      "orientation": "vertical",
+      "x": 3.6,
+      "y": 1.6,
+      "width": 0.9
+    },
+    {
+      "id": "D3",
+      "room_a": "R0_1",
+      "room_b": "R1_1",
+      "orientation": "horizontal",
+      "x": 6.2,
+      "y": 3.2,
+      "width": 0.9
+    },
+    {
+      "id": "D4",
+      "room_a": "R0_1",
+      "room_b": "R0_2",
+      "orientation": "vertical",
+      "x": 8.8,
+      "y": 1.6,
+      "width": 0.9
+    },
+    {
+      "id": "D5",
+      "room_a": "R0_2",
+      "room_b": "R1_2",
+      "orientation": "horizontal",
+      "x": 11.600000000000001,
+      "y": 3.2,
+      "width": 0.9
+    },
+    {
+      "id": "D6",
+      "room_a": "R1_1",
+      "room_b": "R2_1",
+      "orientation": "horizontal",
+      "x": 6.2,
+      "y": 8.4,
+      "width": 0.9
+    },
+    {
+      "id": "D7",
+      "room_a": "R1_0",
+      "room_b": "R2_0",
+      "orientation": "horizontal",
+      "x": 1.8,
+      "y": 8.4,
+      "width": 0.9
+    },
+    {
+      "id": "D_EXT",
+      "room_a": "R0_0",
+      "room_b": "EXTERIOR",
+      "orientation": "horizontal",
+      "x": 1.8,
+      "y": 0.0,
+      "width": 0.9
+    }
+  ],
+  "columns": [
+    {
+      "id": "C_0_0",
+      "x": 0.0,
+      "y": 0.0,
+      "edges": [
+        "south",
+        "west"
+      ]
+    },
+    {
+      "id": "C_1_0",
+      "x": 3.6,
+      "y": 0.0,
+      "edges": [
+        "south"
+      ]
+    },
+    {
+      "id": "C_2_0",
+      "x": 8.8,
+      "y": 0.0,
+      "edges": [
+        "south"
+      ]
+    },
+    {
+      "id": "C_3_0",
+      "x": 14.4,
+      "y": 0.0,
+      "edges": [
+        "south",
+        "east"
+      ]
+    },
+    {
+      "id": "C_1_1",
+      "x": 3.6,
+      "y": 3.2,
+      "edges": []
+    },
+    {
+      "id": "C_2_1",
+      "x": 8.8,
+      "y": 3.2,
+      "edges": []
+    },
+    {
+      "id": "C_3_1",
+      "x": 14.4,
+      "y": 3.2,
+      "edges": [
+        "east"
+      ]
+    },
+    {
+      "id": "C_0_2",
+      "x": 0.0,
+      "y": 8.4,
+      "edges": [
+        "west"
+      ]
+    },
+    {
+      "id": "C_1_2",
+      "x": 3.6,
+      "y": 8.4,
+      "edges": []
+    },
+    {
+      "id": "C_2_2",
+      "x": 8.8,
+      "y": 8.4,
+      "edges": []
+    },
+    {
+      "id": "C_0_3",
+      "x": 0.0,
+      "y": 12.8,
+      "edges": [
+        "north",
+        "west"
+      ]
+    },
+    {
+      "id": "C_1_3",
+      "x": 3.6,
+      "y": 12.8,
+      "edges": [
+        "north"
+      ]
+    },
+    {
+      "id": "C_2_3",
+      "x": 8.8,
+      "y": 12.8,
+      "edges": [
+        "north"
+      ]
+    },
+    {
+      "id": "C_3_3",
+      "x": 14.4,
+      "y": 12.8,
+      "edges": [
+        "north",
+        "east"
+      ]
+    }
+  ],
+  "primitives": {},
+  "title_block_rules": {
+    "min_clear_width_m": 3.0,
+    "drawing_code": "ARC-FP-0108"
+  },
+  "rendered_text_boxes": [
+    {
+      "label": "Guest Room 3.6m × 3.2m",
+      "x0": 1.303,
+      "y0": 1.345,
+      "x1": 2.297,
+      "y1": 1.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "Office Cabin 5.2m × 3.2m",
+      "x0": 5.658,
+      "y0": 1.345,
+      "x1": 6.742,
+      "y1": 1.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "Master Bedroom 5.6m × 3.2m",
+      "x0": 10.968,
+      "y0": 1.345,
+      "x1": 12.232,
+      "y1": 1.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "Living Room 3.6m × 5.2m",
+      "x0": 1.303,
+      "y0": 5.545,
+      "x1": 2.297,
+      "y1": 6.055,
+      "font_size": 8.5
+    },
+    {
+      "label": "Study 5.2m × 5.2m",
+      "x0": 5.703,
+      "y0": 5.545,
+      "x1": 6.697,
+      "y1": 6.055,
+      "font_size": 8.5
+    },
+    {
+      "label": "Studio Bay 5.6m × 5.2m",
+      "x0": 11.103,
+      "y0": 5.545,
+      "x1": 12.097,
+      "y1": 6.055,
+      "font_size": 8.5
+    },
+    {
+      "label": "Conference Room 3.6m × 4.4m",
+      "x0": 1.123,
+      "y0": 10.345,
+      "x1": 2.477,
+      "y1": 10.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "Lounge 5.2m × 4.4m",
+      "x0": 5.703,
+      "y0": 10.345,
+      "x1": 6.697,
+      "y1": 10.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "Service Shaft 5.6m × 4.4m",
+      "x0": 11.013,
+      "y0": 10.345,
+      "x1": 12.187,
+      "y1": 10.855,
+      "font_size": 8.5
+    },
+    {
+      "label": "3.6 m",
+      "x0": 1.587,
+      "y0": 13.65,
+      "x1": 2.013,
+      "y1": 13.89,
+      "font_size": 8.0
+    },
+    {
+      "label": "5.2 m",
+      "x0": 5.987,
+      "y0": 13.65,
+      "x1": 6.412,
+      "y1": 13.89,
+      "font_size": 8.0
+    },
+    {
+      "label": "5.6 m",
+      "x0": 11.388,
+      "y0": 13.65,
+      "x1": 11.813,
+      "y1": 13.89,
+      "font_size": 8.0
+    },
+    {
+      "label": "3.2 m",
+      "x0": -1.612,
+      "y0": 1.48,
+      "x1": -1.187,
+      "y1": 1.72,
+      "font_size": 8.0
+    },
+    {
+      "label": "5.2 m",
+      "x0": -1.612,
+      "y0": 5.68,
+      "x1": -1.187,
+      "y1": 5.92,
+      "font_size": 8.0
+    },
+    {
+      "label": "4.4 m",
+      "x0": -1.612,
+      "y0": 10.48,
+      "x1": -1.187,
+      "y1": 10.72,
+      "font_size": 8.0
+    },
+    {
+      "label": "N",
+      "x0": 15.742,
+      "y0": 13.485,
+      "x1": 15.858,
+      "y1": 13.815,
+      "font_size": 11.0
+    },
+    {
+      "label": "STRUCTVQA ARCHITECTURAL FLOORPLAN | DWG: ARC-FP-0108 | UNITS: METERS | DESIGN RULE: MIN CLEAR ROOM WIDTH = 3.0 m",
+      "x0": 3.478,
+      "y0": -1.364,
+      "x1": 12.522,
+      "y1": -1.136,
+      "font_size": 7.6
+    },
+    {
+      "label": "LEGEND: [■ Solid Square] RCC Structural Column   |   [Blue Arc Gap] Door Opening   |   [Hatched] Service Shaft (Non-Habitable)",
+      "x0": 3.18,
+      "y0": -1.928,
+      "x1": 12.82,
+      "y1": -1.712,
+      "font_size": 7.2
+    }
+  ],
+  "metadata": {
+    "bfs_start_id": "R1_2",
+    "bfs_start_name": "Studio Bay",
+    "bfs_end_id": "R2_0",
+    "bfs_end_name": "Conference Room",
+    "target_edge": "west"
+  }
+}

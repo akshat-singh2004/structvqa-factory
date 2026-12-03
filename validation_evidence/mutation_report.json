@@ -1,0 +1,36 @@
+{
+  "families_tested": 4,
+  "total_mutants": 20,
+  "killed": 20,
+  "kill_rate_pct": 100.0,
+  "by_family": {
+    "architectural_floorplan": {
+      "corrupted_ground_truth": true,
+      "overlapping_labels": true,
+      "missing_visual_grounding": true,
+      "prompt_answer_leakage": true,
+      "missing_image_artifact": true
+    },
+    "rebar_section": {
+      "corrupted_ground_truth": true,
+      "overlapping_labels": true,
+      "missing_visual_grounding": true,
+      "prompt_answer_leakage": true,
+      "missing_image_artifact": true
+    },
+    "scurve_chart": {
+      "corrupted_ground_truth": true,
+      "overlapping_labels": true,
+      "missing_visual_grounding": true,
+      "prompt_answer_leakage": true,
+      "missing_image_artifact": true
+    },
+    "challan_audit": {
+      "corrupted_ground_truth": true,
+      "overlapping_labels": true,
+      "missing_visual_grounding": true,
+      "prompt_answer_leakage": true,
+      "missing_image_artifact": true
+    }
+  }
+}

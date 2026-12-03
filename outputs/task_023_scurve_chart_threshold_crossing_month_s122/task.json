@@ -1,0 +1,20 @@
+{
+  "task_id": "f3_scurve_threshold_crossing_month_122",
+  "family": "scurve_chart",
+  "subtype": "threshold_crossing_month",
+  "seed": 122,
+  "difficulty": "hard",
+  "image_path": "outputs\\task_023_scurve_chart_threshold_crossing_month_s122\\image.png",
+  "question": "Which is the earliest month in which the Actual Progress curve (red solid line) reaches or exceeds the horizontal green Milestone Release Gate line? Return the month label.",
+  "answer_type": "string",
+  "ground_truth": "M8",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "GATE: 75%",
+    "M8"
+  ],
+  "reasoning_steps": [
+    "Locate horizontal Milestone Release Gate line at 75%",
+    "First month where Actual curve reaches or exceeds 75% is M8 (75%)"
+  ]
+}

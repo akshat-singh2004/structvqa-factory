@@ -1,0 +1,20 @@
+{
+  "task_id": "f1_floorplan_door_traversal_bfs_120",
+  "family": "architectural_floorplan",
+  "subtype": "door_traversal_bfs",
+  "seed": 120,
+  "difficulty": "hard",
+  "image_path": "outputs\\task_021_architectural_floorplan_door_traversal_bfs_s120\\image.png",
+  "question": "Starting inside Office Cabin, what is the minimum number of interior door openings (shown as blue arc gaps) you must pass through to reach Dining Hall?",
+  "answer_type": "integer",
+  "ground_truth": "5",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "Office Cabin",
+    "Dining Hall"
+  ],
+  "reasoning_steps": [
+    "Trace interior door openings from R1_2 to R2_0",
+    "Shortest BFS path crosses 5 interior door(s)"
+  ]
+}

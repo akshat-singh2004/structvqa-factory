@@ -1,0 +1,19 @@
+{
+  "task_id": "f1_floorplan_perimeter_column_count_108",
+  "family": "architectural_floorplan",
+  "subtype": "perimeter_column_count",
+  "seed": 108,
+  "difficulty": "hard",
+  "image_path": "outputs\\task_009_architectural_floorplan_perimeter_column_count_s108\\image.png",
+  "question": "Using the North arrow for orientation, how many RCC structural columns (solid black squares) lie along the WEST exterior perimeter wall?",
+  "answer_type": "integer",
+  "ground_truth": "3",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "N"
+  ],
+  "reasoning_steps": [
+    "Locate WEST exterior wall via North compass arrow",
+    "Count solid black structural column markers on that edge: 3"
+  ]
+}

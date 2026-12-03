@@ -1,0 +1,246 @@
+{
+  "task_id": "f1_floorplan_area_exclusion_100",
+  "family": "architectural_floorplan",
+  "seed": 100,
+  "difficulty": "easy",
+  "units": "m",
+  "canvas_width_m": 8.0,
+  "canvas_height_m": 8.0,
+  "rooms": [
+    {
+      "id": "R0_0",
+      "name": "Office Cabin",
+      "category": "habitable",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 3.6,
+      "h": 4.4
+    },
+    {
+      "id": "R0_1",
+      "name": "Conference Room",
+      "category": "habitable",
+      "x": 3.6,
+      "y": 0.0,
+      "w": 4.4,
+      "h": 4.4
+    },
+    {
+      "id": "R1_0",
+      "name": "Dining Hall",
+      "category": "habitable",
+      "x": 0.0,
+      "y": 4.4,
+      "w": 3.6,
+      "h": 3.6
+    },
+    {
+      "id": "R1_1",
+      "name": "Service Shaft",
+      "category": "service_shaft",
+      "x": 3.6,
+      "y": 4.4,
+      "w": 4.4,
+      "h": 3.6
+    }
+  ],
+  "doors": [
+    {
+      "id": "D1",
+      "room_a": "R0_0",
+      "room_b": "R1_0",
+      "orientation": "horizontal",
+      "x": 1.8,
+      "y": 4.4,
+      "width": 0.9
+    },
+    {
+      "id": "D2",
+      "room_a": "R0_0",
+      "room_b": "R0_1",
+      "orientation": "vertical",
+      "x": 3.6,
+      "y": 2.2,
+      "width": 0.9
+    },
+    {
+      "id": "D_EXT",
+      "room_a": "R0_0",
+      "room_b": "EXTERIOR",
+      "orientation": "horizontal",
+      "x": 1.8,
+      "y": 0.0,
+      "width": 0.9
+    }
+  ],
+  "columns": [
+    {
+      "id": "C_0_0",
+      "x": 0.0,
+      "y": 0.0,
+      "edges": [
+        "south",
+        "west"
+      ]
+    },
+    {
+      "id": "C_1_0",
+      "x": 3.6,
+      "y": 0.0,
+      "edges": [
+        "south"
+      ]
+    },
+    {
+      "id": "C_2_0",
+      "x": 8.0,
+      "y": 0.0,
+      "edges": [
+        "south",
+        "east"
+      ]
+    },
+    {
+      "id": "C_1_1",
+      "x": 3.6,
+      "y": 4.4,
+      "edges": []
+    },
+    {
+      "id": "C_2_1",
+      "x": 8.0,
+      "y": 4.4,
+      "edges": [
+        "east"
+      ]
+    },
+    {
+      "id": "C_0_2",
+      "x": 0.0,
+      "y": 8.0,
+      "edges": [
+        "north",
+        "west"
+      ]
+    },
+    {
+      "id": "C_1_2",
+      "x": 3.6,
+      "y": 8.0,
+      "edges": [
+        "north"
+      ]
+    },
+    {
+      "id": "C_2_2",
+      "x": 8.0,
+      "y": 8.0,
+      "edges": [
+        "north",
+        "east"
+      ]
+    }
+  ],
+  "primitives": {},
+  "title_block_rules": {
+    "min_clear_width_m": 3.0,
+    "drawing_code": "ARC-FP-0100"
+  },
+  "rendered_text_boxes": [
+    {
+      "label": "Office Cabin 3.6m × 4.4m",
+      "x0": 1.258,
+      "y0": 1.945,
+      "x1": 2.342,
+      "y1": 2.455,
+      "font_size": 8.5
+    },
+    {
+      "label": "Conference Room 4.4m × 4.4m",
+      "x0": 5.123,
+      "y0": 1.945,
+      "x1": 6.477,
+      "y1": 2.455,
+      "font_size": 8.5
+    },
+    {
+      "label": "Dining Hall 3.6m × 3.6m",
+      "x0": 1.303,
+      "y0": 5.945,
+      "x1": 2.297,
+      "y1": 6.455,
+      "font_size": 8.5
+    },
+    {
+      "label": "Service Shaft 4.4m × 3.6m",
+      "x0": 5.213,
+      "y0": 5.945,
+      "x1": 6.387,
+      "y1": 6.455,
+      "font_size": 8.5
+    },
+    {
+      "label": "3.6 m",
+      "x0": 1.587,
+      "y0": 8.85,
+      "x1": 2.013,
+      "y1": 9.09,
+      "font_size": 8.0
+    },
+    {
+      "label": "4.4 m",
+      "x0": 5.588,
+      "y0": 8.85,
+      "x1": 6.013,
+      "y1": 9.09,
+      "font_size": 8.0
+    },
+    {
+      "label": "4.4 m",
+      "x0": -1.612,
+      "y0": 2.08,
+      "x1": -1.187,
+      "y1": 2.32,
+      "font_size": 8.0
+    },
+    {
+      "label": "3.6 m",
+      "x0": -1.612,
+      "y0": 6.08,
+      "x1": -1.187,
+      "y1": 6.32,
+      "font_size": 8.0
+    },
+    {
+      "label": "N",
+      "x0": 9.342,
+      "y0": 8.685,
+      "x1": 9.458,
+      "y1": 9.015,
+      "font_size": 11.0
+    },
+    {
+      "label": "STRUCTVQA ARCHITECTURAL FLOORPLAN | DWG: ARC-FP-0100 | UNITS: METERS | DESIGN RULE: MIN CLEAR ROOM WIDTH = 3.0 m",
+      "x0": 0.278,
+      "y0": -1.364,
+      "x1": 9.322,
+      "y1": -1.136,
+      "font_size": 7.6
+    },
+    {
+      "label": "LEGEND: [■ Solid Square] RCC Structural Column   |   [Blue Arc Gap] Door Opening   |   [Hatched] Service Shaft (Non-Habitable)",
+      "x0": -0.02,
+      "y0": -1.928,
+      "x1": 9.62,
+      "y1": -1.712,
+      "font_size": 7.2
+    }
+  ],
+  "metadata": {
+    "bfs_start_id": "R0_1",
+    "bfs_start_name": "Conference Room",
+    "bfs_end_id": "R1_0",
+    "bfs_end_name": "Dining Hall",
+    "target_edge": "west"
+  }
+}

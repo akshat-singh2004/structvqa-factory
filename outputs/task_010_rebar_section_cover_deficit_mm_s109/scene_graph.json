@@ -1,0 +1,110 @@
+{
+  "task_id": "f2_rebar_cover_deficit_mm_109",
+  "family": "rebar_section",
+  "seed": 109,
+  "difficulty": "hard",
+  "units": "mm",
+  "canvas_width_m": 16.0,
+  "canvas_height_m": 11.0,
+  "rooms": [],
+  "doors": [],
+  "columns": [],
+  "primitives": {
+    "width_mm": 400,
+    "depth_mm": 500,
+    "bottom_bar_count": 5,
+    "top_bar_count": 2,
+    "bottom_bar_dia_mm": 20,
+    "top_bar_dia_mm": 16,
+    "actual_cover_mm": 25,
+    "stirrup_spacing_mm": 100
+  },
+  "title_block_rules": {
+    "min_clear_cover_mm": 40,
+    "pi": 3.1416,
+    "drawing_code": "STR-BM-0109"
+  },
+  "rendered_text_boxes": [
+    {
+      "label": "Beam Width b = 400 mm",
+      "x0": 5.14,
+      "y0": 9.317,
+      "x1": 7.26,
+      "y1": 9.583,
+      "font_size": 8.5
+    },
+    {
+      "label": "Depth D 500 mm",
+      "x0": 1.347,
+      "y0": 5.534,
+      "x1": 2.053,
+      "y1": 6.066,
+      "font_size": 8.5
+    },
+    {
+      "label": "REINFORCEMENT CALLOUTS",
+      "x0": 11.351,
+      "y0": 7.913,
+      "x1": 13.649,
+      "y1": 8.188,
+      "font_size": 8.8
+    },
+    {
+      "label": "Bottom Tension Bar (Red): Ø20 mm",
+      "x0": 10.942,
+      "y0": 6.972,
+      "x1": 14.058,
+      "y1": 7.228,
+      "font_size": 8.2
+    },
+    {
+      "label": "Top Hanger Bar (Blue): Ø16 mm",
+      "x0": 11.088,
+      "y0": 6.072,
+      "x1": 13.912,
+      "y1": 6.328,
+      "font_size": 8.2
+    },
+    {
+      "label": "Shear Stirrup: Ø8 @ 100 mm c/c",
+      "x0": 11.039,
+      "y0": 5.172,
+      "x1": 13.961,
+      "y1": 5.428,
+      "font_size": 8.2
+    },
+    {
+      "label": "Actual Clear Cover: 25 mm",
+      "x0": 11.223,
+      "y0": 4.216,
+      "x1": 13.777,
+      "y1": 4.484,
+      "font_size": 8.6
+    },
+    {
+      "label": "Section Ref: STR-BM-0109",
+      "x0": 11.389,
+      "y0": 3.428,
+      "x1": 13.611,
+      "y1": 3.672,
+      "font_size": 7.8
+    },
+    {
+      "label": "STRUCTVQA RCC BEAM SECTION | DWG: STR-BM-0109 | MIN CLEAR COVER = 40 mm | PI = 3.1416",
+      "x0": 4.063,
+      "y0": 1.628,
+      "x1": 11.937,
+      "y1": 1.872,
+      "font_size": 7.8
+    },
+    {
+      "label": "STEEL AREA FORMULA: A = n * (PI / 4) * d^2 (mm^2)  |  [Red Circle] Bottom Bar  |  [Blue Circle] Top Bar",
+      "x0": 3.474,
+      "y0": 0.834,
+      "x1": 12.526,
+      "y1": 1.066,
+      "font_size": 7.4
+    }
+  ],
+  "metadata": {}
+}

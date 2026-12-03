@@ -1,0 +1,264 @@
+{
+  "task_id": "f4_challan_clause42_cement_penalty_inr_123",
+  "family": "challan_audit",
+  "seed": 123,
+  "difficulty": "hard",
+  "units": "INR/m3",
+  "canvas_width_m": 16.0,
+  "canvas_height_m": 11.0,
+  "rooms": [],
+  "doors": [],
+  "columns": [],
+  "primitives": {
+    "challan_no": "CHLN-2026-0123",
+    "vehicle": "UP32-KT-5551",
+    "grade": "M45",
+    "billed_volume_m3": 6.5,
+    "gross_weight_kg": 23200,
+    "tare_weight_kg": 11200,
+    "net_weight_kg": 12000,
+    "concrete_rate_inr": 7800,
+    "claimed_cement_bags": 60,
+    "plc_cement_kg": 2800
+  },
+  "title_block_rules": {
+    "concrete_density_kgm3": 2400,
+    "bag_weight_kg": 50,
+    "cement_rate_inr": 420
+  },
+  "rendered_text_boxes": [
+    {
+      "label": "DUAL-SOURCE CONCRETE AUDIT: PAPER CHALLAN VS. GATE WEIGHBRIDGE PLC",
+      "x0": 4.585,
+      "y0": 10.265,
+      "x1": 11.415,
+      "y1": 10.535,
+      "font_size": 9.0
+    },
+    {
+      "label": "PANEL A: SUPPLIER RMC CHALLAN",
+      "x0": 2.699,
+      "y0": 9.224,
+      "x1": 5.501,
+      "y1": 9.476,
+      "font_size": 8.4
+    },
+    {
+      "label": "Challan No:",
+      "x0": 0.95,
+      "y0": 8.03,
+      "x1": 1.962,
+      "y1": 8.27,
+      "font_size": 8.0
+    },
+    {
+      "label": "CHLN-2026-0123",
+      "x0": 5.93,
+      "y0": 8.027,
+      "x1": 7.25,
+      "y1": 8.273,
+      "font_size": 8.2
+    },
+    {
+      "label": "Vehicle Plate:",
+      "x0": 0.95,
+      "y0": 7.11,
+      "x1": 2.238,
+      "y1": 7.35,
+      "font_size": 8.0
+    },
+    {
+      "label": "UP32-KT-5551",
+      "x0": 6.118,
+      "y0": 7.107,
+      "x1": 7.25,
+      "y1": 7.353,
+      "font_size": 8.2
+    },
+    {
+      "label": "Concrete Grade:",
+      "x0": 0.95,
+      "y0": 6.19,
+      "x1": 2.33,
+      "y1": 6.43,
+      "font_size": 8.0
+    },
+    {
+      "label": "M45",
+      "x0": 6.967,
+      "y0": 6.187,
+      "x1": 7.25,
+      "y1": 6.433,
+      "font_size": 8.2
+    },
+    {
+      "label": "Billed Volume:",
+      "x0": 0.95,
+      "y0": 5.27,
+      "x1": 2.238,
+      "y1": 5.51,
+      "font_size": 8.0
+    },
+    {
+      "label": "6.50 m^3",
+      "x0": 6.496,
+      "y0": 5.267,
+      "x1": 7.25,
+      "y1": 5.513,
+      "font_size": 8.2
+    },
+    {
+      "label": "Claimed Cement:",
+      "x0": 0.95,
+      "y0": 4.35,
+      "x1": 2.33,
+      "y1": 4.59,
+      "font_size": 8.0
+    },
+    {
+      "label": "60 bags",
+      "x0": 6.59,
+      "y0": 4.347,
+      "x1": 7.25,
+      "y1": 4.593,
+      "font_size": 8.2
+    },
+    {
+      "label": "Contract Rate:",
+      "x0": 0.95,
+      "y0": 3.43,
+      "x1": 2.238,
+      "y1": 3.67,
+      "font_size": 8.0
+    },
+    {
+      "label": "INR 7800 / m^3",
+      "x0": 5.93,
+      "y0": 3.427,
+      "x1": 7.25,
+      "y1": 3.673,
+      "font_size": 8.2
+    },
+    {
+      "label": "PANEL B: WEIGHBRIDGE & PLC LOG",
+      "x0": 10.451,
+      "y0": 9.224,
+      "x1": 13.349,
+      "y1": 9.476,
+      "font_size": 8.4
+    },
+    {
+      "label": "Gate Ticket:",
+      "x0": 8.75,
+      "y0": 8.03,
+      "x1": 9.854,
+      "y1": 8.27,
+      "font_size": 8.0
+    },
+    {
+      "label": "WB-0123",
+      "x0": 14.39,
+      "y0": 8.027,
+      "x1": 15.05,
+      "y1": 8.273,
+      "font_size": 8.2
+    },
+    {
+      "label": "Vehicle ANPR:",
+      "x0": 8.75,
+      "y0": 7.11,
+      "x1": 9.946,
+      "y1": 7.35,
+      "font_size": 8.0
+    },
+    {
+      "label": "UP32-KT-5551",
+      "x0": 13.918,
+      "y0": 7.107,
+      "x1": 15.05,
+      "y1": 7.353,
+      "font_size": 8.2
+    },
+    {
+      "label": "Gross Weight:",
+      "x0": 8.75,
+      "y0": 6.19,
+      "x1": 9.946,
+      "y1": 6.43,
+      "font_size": 8.0
+    },
+    {
+      "label": "23200 kg",
+      "x0": 14.296,
+      "y0": 6.187,
+      "x1": 15.05,
+      "y1": 6.433,
+      "font_size": 8.2
+    },
+    {
+      "label": "Tare Weight:",
+      "x0": 8.75,
+      "y0": 5.27,
+      "x1": 9.854,
+      "y1": 5.51,
+      "font_size": 8.0
+    },
+    {
+      "label": "11200 kg",
+      "x0": 14.296,
+      "y0": 5.267,
+      "x1": 15.05,
+      "y1": 5.513,
+      "font_size": 8.2
+    },
+    {
+      "label": "PLC Cement Silo:",
+      "x0": 8.75,
+      "y0": 4.35,
+      "x1": 10.222,
+      "y1": 4.59,
+      "font_size": 8.0
+    },
+    {
+      "label": "2800 kg",
+      "x0": 14.39,
+      "y0": 4.347,
+      "x1": 15.05,
+      "y1": 4.593,
+      "font_size": 8.2
+    },
+    {
+      "label": "PLC W/C Ratio:",
+      "x0": 8.75,
+      "y0": 3.43,
+      "x1": 10.038,
+      "y1": 3.67,
+      "font_size": 8.0
+    },
+    {
+      "label": "0.42",
+      "x0": 14.673,
+      "y0": 3.427,
+      "x1": 15.05,
+      "y1": 3.673,
+      "font_size": 8.2
+    },
+    {
+      "label": "AUDIT CONSTANTS: CONCRETE DENSITY = 2400 kg/m^3  |  1 CEMENT BAG = 50 kg  |  CEMENT RATE = INR 420/BAG",
+      "x0": 3.66,
+      "y0": 1.569,
+      "x1": 12.34,
+      "y1": 1.791,
+      "font_size": 7.4
+    },
+    {
+      "label": "ESCROW HOLD = (BILLED m^3 - DELIVERED m^3) * CONTRACT RATE  |  CLAUSE 42 PENALTY = 2 * MISSING BAGS * CEMENT RATE",
+      "x0": 3.322,
+      "y0": 0.812,
+      "x1": 12.678,
+      "y1": 1.028,
+      "font_size": 7.2
+    }
+  ],
+  "metadata": {}
+}

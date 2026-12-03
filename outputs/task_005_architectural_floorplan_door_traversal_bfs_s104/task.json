@@ -1,0 +1,20 @@
+{
+  "task_id": "f1_floorplan_door_traversal_bfs_104",
+  "family": "architectural_floorplan",
+  "subtype": "door_traversal_bfs",
+  "seed": 104,
+  "difficulty": "medium",
+  "image_path": "outputs\\task_005_architectural_floorplan_door_traversal_bfs_s104\\image.png",
+  "question": "Starting inside Living Room, what is the minimum number of interior door openings (shown as blue arc gaps) you must pass through to reach Master Bedroom?",
+  "answer_type": "integer",
+  "ground_truth": "4",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "Living Room",
+    "Master Bedroom"
+  ],
+  "reasoning_steps": [
+    "Trace interior door openings from R0_2 to R1_1",
+    "Shortest BFS path crosses 4 interior door(s)"
+  ]
+}

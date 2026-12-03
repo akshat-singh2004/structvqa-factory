@@ -1,0 +1,21 @@
+{
+  "task_id": "f3_scurve_max_slippage_month_114",
+  "family": "scurve_chart",
+  "subtype": "max_slippage_month",
+  "seed": 114,
+  "difficulty": "easy",
+  "image_path": "outputs\\task_015_scurve_chart_max_slippage_month_s114\\image.png",
+  "question": "Looking at the Planned (blue dashed) and Actual (red solid) S-curves across all shown periods, in which single month is the schedule slippage (Planned minus Actual) the largest? Return the month label (format: M followed by the month number).",
+  "answer_type": "string",
+  "ground_truth": "M3",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "Planned Progress",
+    "Actual Progress",
+    "M3"
+  ],
+  "reasoning_steps": [
+    "Compute Planned - Actual for each month: {'M1': 5, 'M2': 15, 'M3': 25, 'M4': 5, 'M5': 10, 'M6': 15}",
+    "Strict maximum slippage occurs at M3 (25 percentage points)"
+  ]
+}

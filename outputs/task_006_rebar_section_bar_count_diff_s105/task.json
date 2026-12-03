@@ -1,0 +1,20 @@
+{
+  "task_id": "f2_rebar_bar_count_diff_105",
+  "family": "rebar_section",
+  "subtype": "bar_count_diff",
+  "seed": 105,
+  "difficulty": "medium",
+  "image_path": "outputs\\task_006_rebar_section_bar_count_diff_s105\\image.png",
+  "question": "How many more bottom tension bars (red circles) than top hanger bars (blue circles) are drawn inside the beam cross-section?",
+  "answer_type": "integer",
+  "ground_truth": "2",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "Bottom Tension Bar",
+    "Top Hanger Bar"
+  ],
+  "reasoning_steps": [
+    "Count bottom red tension bars (5) and top blue hanger bars (3)",
+    "Subtract: 5 - 3 = 2"
+  ]
+}

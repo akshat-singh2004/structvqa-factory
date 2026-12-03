@@ -1,0 +1,20 @@
+{
+  "task_id": "f1_floorplan_min_width_spec_audit_112",
+  "family": "architectural_floorplan",
+  "subtype": "min_width_spec_audit",
+  "seed": 112,
+  "difficulty": "easy",
+  "image_path": "outputs\\task_013_architectural_floorplan_min_width_spec_audit_s112\\image.png",
+  "question": "According to the Design Rule printed in the drawing title block, which habitable room (excluding Service Shafts) violates the minimum clear room width requirement? Return the exact room name.",
+  "answer_type": "string",
+  "ground_truth": "Conference Room",
+  "tolerance": 0.0,
+  "required_visual_primitives": [
+    "3.0 m",
+    "Conference Room"
+  ],
+  "reasoning_steps": [
+    "Read title block rule: Min Clear Width = 3.0 m",
+    "Compare shortest side of each non-shaft room -> Conference Room (2.4 m < 3.0 m)"
+  ]
+}

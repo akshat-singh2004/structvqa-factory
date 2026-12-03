@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\aksha\.antigravity-ide\Quadillar-LiveView\structvqa-factory\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\aksha\.antigravity-ide\Quadillar-LiveView\structvqa-factory
+collecting ... collected 5 items
+
+tests/test_eval_pipeline.py::test_grader_normalization_and_failure_taxonomy PASSED [ 20%]
+tests/test_eval_pipeline.py::test_offline_eval_and_html_report_generation PASSED [ 40%]
+tests/test_mutations.py::test_all_families_and_subtypes_pass_all_gates PASSED [ 60%]
+tests/test_mutations.py::test_seed_repeatability_and_structural_variation PASSED [ 80%]
+tests/test_mutations.py::test_mutation_suite_across_all_families PASSED  [100%]
+
+============================== 5 passed in 8.56s ==============================

@@ -1,0 +1,22 @@
+name: Docker Offline Verification
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  verify-docker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t structvqa-factory .
+
+      - name: Run offline pytest & mutation suite inside container
+        run: docker run --rm --network none structvqa-factory pytest -v tests/
+
+      - name: Run offline demo-run inside container
+        run: docker run --rm --network none structvqa-factory python -m structvqa demo-run
